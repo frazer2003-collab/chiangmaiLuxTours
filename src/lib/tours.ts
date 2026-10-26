@@ -57,7 +57,7 @@ export const tours: Tour[] = [
       "Minivan drop-off at your Luang Prabang hotel",
     ],
     demoDates: ["2026-08-26", "2026-09-05", "2026-09-19"],
-    chartPosition: 1,
+    chartPosition: 2,
     image: "/photos/boat-yellow.jpg",
     imageAlt: "Mekong slow boat with yellow hull on the river below jungle hills",
     gallery: [
@@ -115,7 +115,7 @@ export const tours: Tour[] = [
       "Friendly local crew",
     ],
     demoDates: ["2026-08-26", "2026-09-05", "2026-09-19"],
-    chartPosition: 2,
+    chartPosition: 1,
     image: "/photos/slowboat-pier.jpg",
     imageAlt: "Local boats moored at the Mekong pier with a Lao flag",
     gallery: [
