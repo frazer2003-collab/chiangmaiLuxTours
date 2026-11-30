@@ -70,12 +70,12 @@ export function RiverRoutesSection({
   return (
     <section
       id="tours"
-      className={`relative border-b border-[var(--river-blue)]/10 bg-[var(--chart-paper)] py-5 sm:py-16 scroll-mt-[4.75rem]`}
+      className={`relative border-b border-[var(--river-blue)]/10 bg-[var(--chart-paper)] py-3 sm:py-16 scroll-mt-[4.75rem]`}
     >
       <div className="chart-grid absolute inset-0 opacity-[0.35]" aria-hidden />
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mb-2 max-w-2xl sm:mb-8">
-          <h2 className="font-[family-name:var(--font-chart)] text-2xl tracking-[-0.02em] text-[var(--ink)] sm:text-4xl">
+        <div className="mb-1.5 max-w-2xl sm:mb-8">
+          <h2 className="font-[family-name:var(--font-chart)] text-xl tracking-[-0.02em] text-[var(--ink)] sm:text-4xl">
             River routes
           </h2>
           <p className="mt-3 hidden text-base leading-relaxed text-[var(--ink-muted)] sm:block">
@@ -156,26 +156,28 @@ export function RiverRoutesSection({
               <li key={tour.id}>
                 <article
                   onClick={() => setSelectedId(tour.id)}
-                  className={`flex cursor-pointer items-center gap-3 rounded-2xl bg-white p-2 pr-3 shadow-[0_14px_30px_-18px_rgba(15,39,64,0.45)] ${
+                  className={`flex cursor-pointer items-center gap-2 rounded-xl bg-white p-1.5 pr-2 shadow-[0_14px_30px_-18px_rgba(15,39,64,0.45)] ${
                     isSelected
                       ? "ring-2 ring-[var(--marker-yellow)]"
                       : "ring-1 ring-[var(--river-blue)]/15"
                   }`}
                 >
-                  <div className="relative h-14 w-16 shrink-0 overflow-hidden rounded-xl">
+                  <div className="relative h-11 w-14 shrink-0 overflow-hidden rounded-lg">
                     <RoutePhoto
                       src={tour.image}
                       alt=""
                       className="h-full w-full"
-                      sizes="76px"
+                      sizes="56px"
                     />
-                    <span className="absolute left-1 top-1 flex h-5 w-5 items-center justify-center rounded-full bg-[var(--marker-yellow)] text-[10px] font-bold text-[var(--ink)]">
+                    <span className="absolute left-0.5 top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-[var(--marker-yellow)] text-[9px] font-bold text-[var(--ink)]">
                       {tour.chartPosition}
                     </span>
                   </div>
                   <div className="min-w-0 flex-1">
-                    <h3 className="text-sm font-semibold leading-snug text-[var(--ink)]">{title.route}</h3>
-                    <p className="mt-0.5 text-xs leading-snug text-[var(--ink-muted)]">
+                    <h3 className="truncate text-[13px] font-semibold leading-tight text-[var(--ink)]">
+                      {title.route}
+                    </h3>
+                    <p className="truncate text-[11px] leading-tight text-[var(--ink-muted)]">
                       {title.tier ? `${title.tier.replace(/[()]/g, "")} · ` : ""}
                       <span className="font-semibold text-[var(--ink)]">{tour.price}</span>
                     </p>
@@ -184,7 +186,7 @@ export function RiverRoutesSection({
                     tourId={tour.id}
                     tourName={tour.name}
                     bookable={isTourBookableOnline(tour, inventoryLive)}
-                    className="pressable inline-flex min-h-11 shrink-0 items-center rounded-full bg-[var(--marker-yellow)] px-3 text-sm font-semibold text-[var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--river-blue)]"
+                    className="pressable inline-flex min-h-9 shrink-0 items-center rounded-full bg-[var(--marker-yellow)] px-2.5 text-xs font-semibold text-[var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--river-blue)]"
                   >
                     Book
                   </BookTourButton>

@@ -108,23 +108,23 @@ export function LandingContent({
             d="M0,80 C240,20 480,100 720,60 C960,20 1200,90 1440,40 L1440,120 L0,120 Z"
           />
         </svg>
-        <div className="relative mx-auto max-w-6xl px-4 pb-10 pt-5 sm:flex sm:min-h-[42rem] sm:items-center sm:px-6 sm:pb-28 sm:pt-16">
+        <div className="relative mx-auto max-w-6xl px-4 pb-7 pt-4 sm:flex sm:min-h-[42rem] sm:items-center sm:px-6 sm:pb-28 sm:pt-16">
           <div className="max-w-xl">
-            <h1 className="font-[family-name:var(--font-chart)] text-[2rem] leading-[1.05] tracking-[-0.03em] text-balance sm:text-[clamp(2.35rem,6vw,3.25rem)]">
+            <h1 className="font-[family-name:var(--font-chart)] text-[1.75rem] leading-[1.05] tracking-[-0.03em] text-balance sm:text-[clamp(2.35rem,6vw,3.25rem)]">
               Cruise the Mighty Mekong
             </h1>
             <p className="mt-4 hidden max-w-xl text-base leading-relaxed text-white/88 sm:block sm:text-lg">
               {SHARED_TOUR_INTRO}
             </p>
-            <div className="mt-6 flex flex-wrap items-center gap-3">
+            <div className="mt-4 flex flex-wrap items-center gap-3 sm:mt-6">
               <a
                 href="#tours"
-                className="pressable inline-flex min-h-11 items-center gap-2 rounded-full bg-[var(--marker-yellow)] px-5 py-3 text-sm font-semibold text-[var(--ink)] shadow-[0_8px_20px_-8px_rgba(242,201,76,0.8)] transition hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="pressable inline-flex min-h-10 items-center gap-2 rounded-full bg-[var(--marker-yellow)] px-4 py-2.5 text-sm font-semibold text-[var(--ink)] shadow-[0_8px_20px_-8px_rgba(242,201,76,0.8)] transition hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:min-h-11 sm:px-5 sm:py-3"
               >
                 Choose a route
                 <IconChevron className="h-4 w-4" />
               </a>
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-[var(--river-navy)]/45 px-4 py-2 text-xs font-medium text-white/92">
+              <div className="hidden items-center gap-2 rounded-full border border-white/20 bg-[var(--river-navy)]/45 px-4 py-2 text-xs font-medium text-white/92 sm:inline-flex">
                 <IconShield className="h-4 w-4 text-[var(--marker-yellow)]" />
                 TAT Licence ID 21/01279
               </div>

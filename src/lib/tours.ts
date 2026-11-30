@@ -139,7 +139,7 @@ export const tours: Tour[] = [
     perfectFor: "Travellers starting at the Chiang Khong border who want a guided two-day cruise",
     overnightNote:
       "Overnight in Pakbeng is not included. You transfer on your own to a hotel you have booked, then rejoin the boat the next morning.",
-    price: "฿5,700 / person",
+    price: "฿5,600 / person",
     meetingPoint: "Chiang Khong — hotel pickup at 7:00 am",
     highlights: [
       "Luxury slow boat · 2 days · 1 night",
@@ -332,7 +332,7 @@ export const tours: Tour[] = [
     from: "Chiang Rai",
     to: "Luang Prabang",
     perfectFor: "Travellers who prefer speed and want to reach Luang Prabang in a single day",
-    price: "฿1,800 / person",
+    price: "฿1,790 / person",
     meetingPoint: "Chiang Rai — hotel pickup at 5:00 am",
     highlights: [
       "Van + van + Train K11 · 1 day",
@@ -391,7 +391,7 @@ export const tours: Tour[] = [
     from: "Chiang Rai",
     to: "Vang Vieng",
     perfectFor: "Travellers heading for the limestone karsts and rivers of Vang Vieng",
-    price: "฿1,800 / person",
+    price: "฿1,990 / person",
     meetingPoint: "Chiang Rai — hotel pickup at 5:00 am",
     highlights: [
       "Van + van + Train K11 · 1 day",
@@ -450,7 +450,7 @@ export const tours: Tour[] = [
     from: "Chiang Rai",
     to: "Vientiane",
     perfectFor: "Travellers continuing to the Lao capital or onward connections",
-    price: "฿1,800 / person",
+    price: "฿2,190 / person",
     meetingPoint: "Chiang Rai — hotel pickup at 5:00 am",
     highlights: [
       "Van + van + Train K11 · 1 day",
