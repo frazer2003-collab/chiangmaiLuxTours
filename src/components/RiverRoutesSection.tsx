@@ -79,7 +79,7 @@ export function RiverRoutesSection({
             River routes
           </h2>
           <p className="mt-3 hidden text-base leading-relaxed text-[var(--ink-muted)] sm:block">
-            Six routes into Laos — by slow boat, van, or train, ending in Luang Prabang,
+            Eight routes into Laos — by slow boat, van, or train, ending in Luang Prabang,
             Vang Vieng, or Vientiane.
           </p>
         </div>

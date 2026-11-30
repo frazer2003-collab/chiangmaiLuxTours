@@ -34,7 +34,7 @@ export function LandingContent({
   const faqs = [
   {
     q: "What should I bring on the river journey?",
-    a: "Light luggage, sun protection, passport for border checks, and cash for stops en route. Boat routes stop overnight in Pakbeng, which you arrange yourself. The Laos visa on arrival is about 40 USD and is paid by you.",
+    a: "Light luggage, sun protection, passport for border checks, and cash for stops en route. Chiang Mai boats include the first night in Huay Xai; every boat route stops overnight in Pakbeng, which you arrange yourself. The Laos visa on arrival is about 40 USD and is paid by you.",
   },
   {
     q: "Are dates flexible?",
@@ -54,7 +54,7 @@ export function LandingContent({
   },
   {
     q: "Where do I meet the boat?",
-    a: "Chiang Rai routes leave from your hotel. The Chiang Khong luxury boat is picked up in Chiang Khong. Boats finish in Luang Prabang. Train K11 also runs to Vang Vieng and Vientiane.",
+    a: "Chiang Mai and Chiang Rai routes leave from your hotel. The Chiang Khong luxury boat is picked up in Chiang Khong. Boats finish in Luang Prabang. Train K11 also runs to Vang Vieng and Vientiane.",
   },
 ];
 
@@ -142,7 +142,7 @@ export function LandingContent({
           </h2>
           <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              ["Select route", "Luxury or local boat from Chiang Rai, luxury boat from Chiang Khong, or Train K11."],
+              ["Select route", "Luxury or local boat from Chiang Mai or Chiang Rai, luxury boat from Chiang Khong, or Train K11."],
               [
                 "Choose date",
                 inventoryLive
@@ -168,7 +168,7 @@ export function LandingContent({
           </h2>
           <p className="mt-3 max-w-2xl text-base leading-relaxed text-[var(--ink-muted)]">
             Departure hubs for each route — journeys finish in Luang Prabang, Vang Vieng, or
-            Vientiane. Hotel transfer is included.
+            Vientiane. Hotel pickup is included on every route.
           </p>
           <div className="mt-8 grid gap-4 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1.4fr)] lg:items-stretch">
             <RoutePhoto
@@ -257,8 +257,8 @@ export function LandingContent({
             </nav>
           </div>
           <p className="text-sm leading-relaxed text-white/65 sm:col-span-2 lg:col-span-1">
-            Experience the Real Laos — slow boat, van, and train routes from Chiang Rai and
-            Chiang Khong to Luang Prabang, Vang Vieng, and Vientiane.
+            Experience the Real Laos — slow boat, van, and train routes from Chiang Mai,
+            Chiang Rai, and Chiang Khong to Luang Prabang, Vang Vieng, and Vientiane.
           </p>
         </div>
       </footer>

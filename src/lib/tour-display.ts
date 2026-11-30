@@ -5,6 +5,8 @@ const TIER_BADGES: Record<string, string> = {
   "chiang-rai-luang-prabang": "Luxury slow boat · 2 days",
   "chiang-rai-slowboat-luang-prabang": "Local boat · 2 days",
   "chiang-khong-luang-prabang": "Luxury slow boat · 2 days",
+  "chiang-mai-luang-prabang": "Luxury slow boat · 3 days",
+  "chiang-mai-slowboat-luang-prabang": "Local boat · 3 days",
   "chiang-rai-train-luang-prabang": "Van + train · 1 day",
   "chiang-rai-train-vang-vieng": "Van + train · 1 day",
   "chiang-rai-train-vientiane": "Van + train · 1 day",
@@ -12,6 +14,7 @@ const TIER_BADGES: Record<string, string> = {
 
 const BUDGET_TOUR_IDS = new Set([
   "chiang-rai-slowboat-luang-prabang",
+  "chiang-mai-slowboat-luang-prabang",
   "chiang-rai-train-luang-prabang",
   "chiang-rai-train-vang-vieng",
   "chiang-rai-train-vientiane",
@@ -19,12 +22,14 @@ const BUDGET_TOUR_IDS = new Set([
 
 /**
  * Chart labels name whatever distinguishes a route: the boat type when two
- * Chiang Rai boats share a destination, otherwise the hub or train destination.
+ * boats share a destination, otherwise the hub or train destination.
  */
 const CHART_LABELS: Record<string, string> = {
   "chiang-rai-luang-prabang": "Luxury boat",
   "chiang-rai-slowboat-luang-prabang": "Local boat",
   "chiang-khong-luang-prabang": "Chiang Khong",
+  "chiang-mai-luang-prabang": "Chiang Mai luxury",
+  "chiang-mai-slowboat-luang-prabang": "Chiang Mai local",
   "chiang-rai-train-luang-prabang": "Train · Luang Prabang",
   "chiang-rai-train-vang-vieng": "Train · Vang Vieng",
   "chiang-rai-train-vientiane": "Train · Vientiane",

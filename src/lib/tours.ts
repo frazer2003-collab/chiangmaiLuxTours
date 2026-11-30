@@ -184,6 +184,141 @@ export const tours: Tour[] = [
     ],
   },
   {
+    id: "chiang-mai-luang-prabang",
+    name: "Chiang Mai → Luang Prabang (Luxury Boat)",
+    posterTitle: "CHIANG MAI – LUANG PRABANG (LUXURY BOAT)",
+    tagline: "Three days from Chiang Mai, with Huay Xai hotel and a luxury slow boat",
+    headline: "Cruise the Mighty Mekong",
+    intro:
+      "Van from Chiang Mai to the border with a White Temple lunch stop, overnight at Riverside Huay Xai Hotel, then a luxury slow boat via Pakbeng to Luang Prabang with meals on board and hotel drop-off.",
+    duration: "3 days · 2 nights",
+    durationDetail:
+      "Day 1: Chiang Mai to Huay Xai. Day 2: Huay Xai to Pakbeng. Day 3: Pakbeng to Luang Prabang, with Pak Ou Caves",
+    route: "Chiang Mai → Chiang Khong → Huay Xai → Pakbeng → Luang Prabang",
+    routeDetail:
+      "Chiang Mai – White Temple – Huay Xai (overnight) – Pakbeng (overnight) – Pak Ou Caves – Luang Prabang",
+    from: "Chiang Mai",
+    to: "Luang Prabang",
+    perfectFor: "Travellers starting in Chiang Mai who want a guided three-day luxury Mekong cruise",
+    overnightNote:
+      "Night one at Riverside Huay Xai Hotel is included. Overnight in Pakbeng on night two is not included — arrange your own hotel and rejoin the boat the next morning.",
+    price: "฿8,300 / person",
+    meetingPoint: "Chiang Mai — hotel pickup at 9:00 am",
+    highlights: [
+      "Luxury slow boat · 3 days · 2 nights",
+      "Huay Xai hotel included · Pakbeng hotel not included",
+      "Meals on the boat, village stop, and Pak Ou Caves",
+      `TAT Licence ID ${CONTACT.licence}`,
+    ],
+    experiences: [
+      { title: "Van from Chiang Mai", description: "Hotel pickup at 9:00 am, with a White Temple lunch stop en route." },
+      { title: "Huay Xai Hotel", description: "Overnight at Riverside Huay Xai Hotel before boarding." },
+      { title: "Luxury Slow Boat", description: "Huay Xai to Pakbeng on day 2, Pakbeng to Luang Prabang on day 3." },
+      { title: "Pak Ou Caves", description: "Guided stop at Tham Ting and riverside villages on day 3." },
+    ],
+    itinerary: [
+      {
+        label: "Day 1",
+        detail:
+          "Standard passenger van pickup from your Chiang Mai hotel at 9:00 am. Lunch stop at the White Temple (Wat Rong Khun) in Chiang Rai — lunch is at your own expense. Arrive Chiang Khong immigration around 3:30 pm. Staff help with visa documents and a photo for the application, then the shuttle across to Huay Xai. Laos visa on arrival is about 40 USD plus about ฿70 in border fees, paid by you. Transfer to Riverside Huay Xai Hotel for the night (included).",
+      },
+      {
+        label: "Day 2",
+        detail:
+          "Hotel pickup at 8:30 am to Huay Xai slow boat pier. The luxury slow boat (max 40 passengers) departs between 9:45 and 10:00 am for Pakbeng, with lunch, tea, and coffee on board and a guided riverside village stop. Arrive Pakbeng around 4:00 pm. Overnight in Pakbeng is not included — book your own hotel or ask the guide for recommendations.",
+      },
+      {
+        label: "Day 3",
+        detail:
+          "Make your own way to Pakbeng pier by 8:00 am. Breakfast on board is included. Depart for Luang Prabang with lunch, tea, and coffee, village stops, and the Pak Ou Caves (Tham Ting). Arrive Luang Prabang terminal around 4:00 pm, then a van to your pre-booked hotel.",
+      },
+    ],
+    includes: [
+      "Hotel pickup in Chiang Mai",
+      "Border shuttle and pier transfers",
+      "Riverside Huay Xai Hotel (1 night)",
+      "Luxury slow boat ticket (2 days on the river)",
+      "Lunch on day 2, breakfast and lunch on day 3",
+      "Tea and coffee on the boat",
+      "Guided village stop and Pak Ou Caves",
+      "Minivan drop-off at your Luang Prabang hotel",
+    ],
+    demoDates: ["2026-12-05", "2026-12-12", "2026-12-19"],
+    chartPosition: 4,
+    image: "/photos/chiang-mai-luxury-boat.jpg",
+    imageAlt: "Red and white luxury slow boat docked on the Mekong below misty hills",
+    gallery: [
+      { src: "/photos/cabin.jpg", alt: "Wooden cabin seating along the slow boat aisle" },
+      { src: "/photos/interior.jpg", alt: "Covered cabin with booth seating and life jackets" },
+    ],
+  },
+  {
+    id: "chiang-mai-slowboat-luang-prabang",
+    name: "Chiang Mai → Luang Prabang (Local Boat)",
+    posterTitle: "CHIANG MAI – LUANG PRABANG (LOCAL BOAT)",
+    tagline: "Three days from Chiang Mai on the classic local boat via Pakbeng",
+    headline: "Cruise the Mighty Mekong",
+    intro:
+      "Van from Chiang Mai to the border with a White Temple lunch stop, overnight at Riverside Huay Xai Hotel, then the traditional local slow boat via Pakbeng to Luang Prabang.",
+    duration: "3 days · 2 nights",
+    durationDetail:
+      "Day 1: Chiang Mai to Huay Xai. Day 2: local boat to Pakbeng. Day 3: local boat to Luang Prabang",
+    route: "Chiang Mai → Chiang Khong → Huay Xai → Pakbeng → Luang Prabang",
+    routeDetail:
+      "Chiang Mai – White Temple – Huay Xai (overnight) – Pakbeng (overnight) – Luang Prabang",
+    from: "Chiang Mai",
+    to: "Luang Prabang",
+    perfectFor: "Backpackers and budget travellers starting in Chiang Mai who want the classic local boat",
+    overnightNote:
+      "Night one at Riverside Huay Xai Hotel is included. Overnight in Pakbeng on night two is not included — arrange your own hotel and rejoin the boat the next morning. Bring your own food and water for the boat days. Keep your boat ticket for both river days.",
+    price: "฿3,300 / person",
+    meetingPoint: "Chiang Mai — hotel pickup at 9:00 am",
+    highlights: [
+      "Local slow boat · 3 days · 2 nights",
+      "Huay Xai hotel included · Pakbeng hotel not included",
+      "Classic backpacker Mekong corridor",
+      `TAT Licence ID ${CONTACT.licence}`,
+    ],
+    experiences: [
+      { title: "Van from Chiang Mai", description: "Hotel pickup at 9:00 am, with a White Temple lunch stop en route." },
+      { title: "Huay Xai Hotel", description: "Overnight at Riverside Huay Xai Hotel before boarding." },
+      { title: "Local Slow Boat", description: "Shared boat (about 120 passengers) Huay Xai–Pakbeng, then Pakbeng–Luang Prabang." },
+      { title: "Mekong Scenery", description: "Riverside villages, rocky rapids, and Pak Ou Caves viewed from the river." },
+    ],
+    itinerary: [
+      {
+        label: "Day 1",
+        detail:
+          "Standard passenger van pickup from your Chiang Mai hotel at 9:00 am. Lunch stop at the White Temple (Wat Rong Khun) in Chiang Rai — lunch is at your own expense. Arrive Chiang Khong immigration around 3:30 pm. Staff help with visa documents and a photo for the application, then the shuttle across to Huay Xai. Laos visa on arrival is about 40 USD plus about ฿70 in border fees, paid by you. Transfer to Riverside Huay Xai Hotel for the night (included).",
+      },
+      {
+        label: "Day 2",
+        detail:
+          "Hotel pickup at 7:15 am to Huay Xai slow boat pier. The local slow boat departs at 8:30 am for Pakbeng. Food and drinks are not provided on board — bring your own meals, snacks, and water. Arrive Pakbeng around 4:00 pm. Overnight in Pakbeng is not included. Keep your original boat ticket for day 3.",
+      },
+      {
+        label: "Day 3",
+        detail:
+          "Make your own way to Pakbeng pier by 8:00 am. The local boat continues to Luang Prabang — again bring your own food and water. You can see Pak Ou Caves (Tham Ting) from the river. Arrive Luang Prabang terminal around 4:00 pm. No hotel transfer is included; arrange your own onward transport.",
+      },
+    ],
+    includes: [
+      "Hotel pickup in Chiang Mai",
+      "Border shuttle and pier transfer on day 2",
+      "Riverside Huay Xai Hotel (1 night)",
+      "Local slow boat ticket (2 days on the river)",
+      "Friendly local crew",
+    ],
+    demoDates: ["2026-12-05", "2026-12-12", "2026-12-19"],
+    chartPosition: 5,
+    image: "/photos/chiang-mai-local-boat.jpg",
+    imageAlt: "Local slow boats on the Mekong with a Lao flag near a rocky bank",
+    gallery: [
+      { src: "/photos/slowboat-pier.jpg", alt: "Local boats moored at the Mekong pier with a Lao flag" },
+      { src: "/photos/van-11-seater.jpg", alt: "11-seater transfer van at the border station" },
+    ],
+  },
+  {
     id: "chiang-rai-train-luang-prabang",
     name: "Chiang Rai → Luang Prabang (Train)",
     posterTitle: "CHIANG RAI – LUANG PRABANG (TRAIN)",
@@ -235,7 +370,7 @@ export const tours: Tour[] = [
       "Train K11 ticket",
     ],
     demoDates: ["2026-10-03", "2026-10-10", "2026-10-17"],
-    chartPosition: 4,
+    chartPosition: 6,
     image: "/photos/train-k11.jpg",
     imageAlt: "Train K11 at Natuey station platform in Laos",
     gallery: [
@@ -294,7 +429,7 @@ export const tours: Tour[] = [
       "Train K11 ticket",
     ],
     demoDates: ["2026-10-03", "2026-10-10", "2026-10-17"],
-    chartPosition: 5,
+    chartPosition: 7,
     image: "/photos/train-k11.jpg",
     imageAlt: "Train K11 at Natuey station platform in Laos",
     gallery: [
@@ -353,7 +488,7 @@ export const tours: Tour[] = [
       "Train K11 ticket",
     ],
     demoDates: ["2026-10-03", "2026-10-10", "2026-10-17"],
-    chartPosition: 6,
+    chartPosition: 8,
     image: "/photos/train-k11.jpg",
     imageAlt: "Train K11 at Natuey station platform in Laos",
     gallery: [
@@ -363,7 +498,6 @@ export const tours: Tour[] = [
 ];
 
 const RETIRED_TOUR_NAMES: Record<string, string> = {
-  "chiang-mai-luang-prabang": "Chiang Mai → Luang Prabang",
   "huay-xai-luang-prabang": "Huay Xai → Luang Prabang",
 };
 
